@@ -1,10 +1,9 @@
-DOMAIN,ip4-localhost
-DOMAIN,ip6-localhost
 DOMAIN,ip4-loopback
+DOMAIN,ip6-localhost
 DOMAIN,ip6-loopback
-DOMAIN,internal,no-resolve
-DOMAIN,lan,DIRECT,no-resolve
-DOMAIN,local,DIRECT
+DOMAIN,internal
+DOMAIN,lan
+DOMAIN,local
 IP-CIDR,240.0.0.0/12,no-resolve
 IP-CIDR,172.16.0.0/12,no-resolve
 IP-CIDR,198.18.0.0/16,no-resolve
