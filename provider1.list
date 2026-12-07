@@ -4,7 +4,6 @@ DOMAIN,ip6-loopback
 DOMAIN,internal
 DOMAIN,lan
 DOMAIN,local
-IP-CIDR6,2a06:98c0:3600::103/32,no-resolve
 IP-CIDR,240.0.0.0/12,no-resolve
 IP-CIDR,172.16.0.0/12,no-resolve
 IP-CIDR,198.18.0.0/16,no-resolve
