@@ -19,6 +19,6 @@ IP-CIDR,169.254.0.0/16,no-resolve
 IP-CIDR6,fc00::/7,no-resolve
 IP-CIDR6,fe80::/10,no-resolve
 IP-CIDR6,fd00::/8,no-resolve
-IP-CIDR,76.76.2.22,DIRECT
+IP-CIDR,76.76.2.22/32,DIRECT
 
   
